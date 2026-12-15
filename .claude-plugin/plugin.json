@@ -1,0 +1,8 @@
+{
+  "name": "loaded-instructions",
+  "version": "0.2.0",
+  "description": "A pane showing your workdir tree with the CLAUDE.md, AGENTS.md, rules, memory and skills that are loaded into context highlighted",
+  "author": { "name": "scarecrowgit" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

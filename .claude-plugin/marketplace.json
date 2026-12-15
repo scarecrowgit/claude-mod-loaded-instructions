@@ -1,0 +1,13 @@
+{
+  "name": "loaded-instructions",
+  "description": "Claude Code mod: see which CLAUDE.md, AGENTS.md, rules, memory and skills are loaded, on a tree of your workdir",
+  "owner": {
+    "name": "scarecrowgit"
+  },
+  "plugins": [
+    {
+      "name": "loaded-instructions",
+      "source": "./"
+    }
+  ]
+}
